@@ -7,62 +7,144 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">Your Name</a>
-      <button class="menu-toggle" aria-label="Open navigation">☰</button>
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
+
+<div class="cursor" id="cursor"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">H<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Work</a></li>
+    <li><a href="contact.html" class="nav-contact-btn">Contact</a></li>
+  </ul>
+</nav>
 
   <main>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h1>Projects</h1>
-          <p>A curated selection of recent work, including live product pages and portfolio builds.</p>
+          <h1>Selected Work</h1>
+          <p>06 Projects</p>
         </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <h2>Visual Brand Launch</h2>
-            <p>Created a marketing landing page with responsive illustrations and conversion-focused layout.</p>
-            <div class="project-meta">
-              <span>HTML/CSS/JS</span>
-              <a href="#">View case study</a>
+        <div class="projects-grid">
+          <!-- Card 1 — Large -->
+          <a href="#" class="project-card large">
+            <div class="project-thumb">
+              <span class="thumb-label">Project 01</span>
             </div>
-          </article>
-          <article class="project-card">
-            <h2>Responsive Portfolio</h2>
-            <p>Built a personal portfolio site with a modular layout and mobile-first design system.</p>
-            <div class="project-meta">
-              <span>Frontend</span>
-              <a href="#">View case study</a>
+            <div class="project-info">
+              <div>
+                <span class="project-tag">Fintech · B2B</span>
+                <h3 class="project-title">Loan Origination System Redesign</h3>
+                <p class="project-desc">Reimagining the end-to-end workflow for loan officers at a leading bank — reducing processing time by 40% through smarter information architecture and contextual actions.</p>
+              </div>
+              <span class="project-arrow">
+                View Case Study
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
             </div>
-          </article>
-          <article class="project-card">
-            <h2>Interactive Gallery</h2>
-            <p>Developed an interactive showcase with animated cards, filters, and smooth hover states.</p>
-            <div class="project-meta">
-              <span>UX/UI</span>
-              <a href="#">View case study</a>
+          </a>
+
+          <!-- Card 2 -->
+          <a href="#" class="project-card">
+            <div class="project-thumb">
+              <span class="thumb-label">Project 02</span>
             </div>
-          </article>
+            <div class="project-info">
+              <div>
+                <span class="project-tag">Marketplace · B2C</span>
+                <h3 class="project-title">E-Commerce Discovery Experience</h3>
+                <p class="project-desc">Redesigning product discovery to reduce drop-off and increase add-to-cart conversion for a high-traffic consumer marketplace.</p>
+              </div>
+              <span class="project-arrow">
+                View Case Study
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 3 -->
+          <a href="#" class="project-card">
+            <div class="project-thumb">
+              <span class="thumb-label">Project 03</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-tag">SaaS · Dashboard</span>
+                <h3 class="project-title">Analytics Dashboard for Trading Platform</h3>
+                <p class="project-desc">Designing a dense data-rich dashboard that helps algo traders monitor strategies in real-time without cognitive overload.</p>
+              </div>
+              <span class="project-arrow">
+                View Case Study
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 4 -->
+          <a href="#" class="project-card">
+            <div class="project-thumb">
+              <span class="thumb-label">Project 04</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-tag">Mobile · Consumer</span>
+                <h3 class="project-title">Onboarding Flow Redesign</h3>
+                <p class="project-desc">Streamlining a 12-step onboarding journey into 5 steps — increasing activation rate by 28% within two weeks of launch.</p>
+              </div>
+              <span class="project-arrow">
+                View Case Study
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 5 -->
+          <a href="#" class="project-card">
+            <div class="project-thumb">
+              <span class="thumb-label">Project 05</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-tag">Design System</span>
+                <h3 class="project-title">Dark Theme Component Library</h3>
+                <p class="project-desc">Building a scalable component library from scratch for a fintech product — 120+ components covering data tables, charts, and complex form patterns.</p>
+              </div>
+              <span class="project-arrow">
+                View Case Study
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 6 -->
+          <a href="#" class="project-card">
+            <div class="project-thumb">
+              <span class="thumb-label">Project 06</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-tag">Research · Strategy</span>
+                <h3 class="project-title">Zero-to-One Feature Discovery</h3>
+                <p class="project-desc">Led end-to-end discovery research for a new feature — from user interviews and synthesis to validated concept and shipped MVP.</p>
+              </div>
+              <span class="project-arrow">
+                View Case Study
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 Your Name. Built with HTML, CSS, and JavaScript.</p>
-      <p><a href="mailto:hello@example.com">hello@example.com</a></p>
-    </div>
-  </footer>
+<footer>
+  <span>© 2026 Hakim Singh</span>
+  <span>Product Designer · Delhi, India</span>
+</footer>
 
   <script src="js/main.js"></script>
 </body>
